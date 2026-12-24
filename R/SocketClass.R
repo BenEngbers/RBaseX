@@ -13,10 +13,6 @@ SocketClass <- R6Class(
     initialize = function(host, port = 1984L, username, password) {
       private$CreateSocket(host, port, username, password)
     },
-    #' @description When releasing the session-object, close the socketConnection
-    finalize = function() {
-      close(private$conn)
-    },
 
     #' @description Send input to the socket and return the response
     #' @details Input is a raw vector, built up by converting all input to raw and concatenating the results
@@ -36,6 +32,9 @@ SocketClass <- R6Class(
 
   private = list(
     conn = NULL,
+    finalize = function() {
+      close(private$conn)
+    },
     sendInput = function(input) {
       writeBin(input, private$conn)
       invisible(self)
