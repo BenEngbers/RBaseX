@@ -10,7 +10,6 @@ All methods that are used by BasexClient and QueryClass
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-new}{\code{SocketClass$new()}}
-\item \href{#method-finalize}{\code{SocketClass$finalize()}}
 \item \href{#method-handShake}{\code{SocketClass$handShake()}}
 \item \href{#method-write_Byte}{\code{SocketClass$write_Byte()}}
 \item \href{#method-clone}{\code{SocketClass$clone()}}
@@ -32,14 +31,6 @@ Initialize a new socket
 }
 \if{html}{\out{</div>}}
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-When releasing the session-object, close the socketConnection
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{SocketClass$finalize()}\if{html}{\out{</div>}}
 }
 
 }
