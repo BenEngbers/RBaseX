@@ -33,7 +33,6 @@ Initialize a new socket
 }
 }
 
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-handShake"></a>}}
 \if{latex}{\out{\hypertarget{method-handShake}{}}}
